@@ -1,6 +1,6 @@
 # Patent Evidence Hunter
 
-Patent Evidence Hunter puts every US patent document cited against a patent into **one** SubQ Savant request and asks for quoted evidence for each element of a claim. A small program then checks every quote against the source text.
+Patent Evidence Hunter puts the US patent documents cited against a patent into **one** SubQ Savant request and asks for candidate quotes for each element of a claim. A small program then checks every quote against the source text.
 
 ![Result of the real run](out/demo.png)
 
@@ -18,6 +18,7 @@ The demo reads claim 1 of US 8,155,672 (location-based event processing) against
 | Quotes found word for word in the document the model named | 24 of 28 |
 | Quotes that are real but credited to the wrong document | 4 of 28 |
 | Quotes not found anywhere in the corpus | 0 of 28 |
+| Quotes the model itself rated only a partial match to the claim element | 26 of 28 |
 
 Quote matching ignores case, punctuation and spacing.
 
@@ -35,7 +36,7 @@ A retriever has to guess the right words first. Here the claim says "derived eve
 
 ## Why the checker matters
 
-In this run Savant credited four real quotes to the wrong patent. In patent work, that mistake can ruin a claim chart. The checker searches the whole corpus for each quote, flags the wrong citation and names the document the quote really comes from.
+In this run Savant credited four real quotes to the wrong patent. In patent work, that mistake can ruin a claim chart. The checker searches the whole corpus for each quote, flags the wrong citation and names a document that does contain the quote. One of the four quotes appears in 12 documents, so the checker shows the first match only.
 
 ## Run it
 
