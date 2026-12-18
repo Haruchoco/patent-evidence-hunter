@@ -1,0 +1,3 @@
+The model says Grannan, Kuhlke and Riedl are not among the documents. That is wrong: all three are there, as US20070244750A1, US20100030806A1 and US20090100459A1. The text files carry publication numbers but no inventor names.
+The element added to claim 1 at allowance (E5) came from dependent claim 5, without its "Session Initiation Protocol" wording. The examiner had earlier rejected claim 5 over Grannan, so the element was not new to the examiner.
+The model found no reference that explicitly discloses E5 as claimed. We did not check that conclusion by reading all 117 patents.
