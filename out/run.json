@@ -1,0 +1,409 @@
+{
+ "target": "US8155672B2",
+ "documents": 120,
+ "meta": {
+  "model": "subq-savant-1.4",
+  "reasoning_effort": "high",
+  "requests": 1,
+  "usage": {
+   "prompt_tokens": 1626810,
+   "completion_tokens": 35579,
+   "total_tokens": 1662389,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 31486
+   }
+  },
+  "finish_reason": "stop",
+  "seconds_to_answer": 410.5,
+  "seconds_total": 451.4
+ },
+ "result": {
+  "evidence": [
+   {
+    "element": "E1",
+    "doc": "US20070118604A1",
+    "quote": "The subscribe requests may, for example, have included information relating to a corresponding request for notification of an event or set of events",
+    "why": "A request that names an event of interest (a subscribed event or set of events) is received by the presence/central server.",
+    "strength": "explicit",
+    "check": "verified"
+   },
+   {
+    "element": "E1",
+    "doc": "US20050143097A1",
+    "quote": "obtaining a request from a subscriber associated with a first mobile device for notification when at least one person associated with a second mobile device arrives at or near a predetermined location",
+    "why": "A request pertaining to an event of interest (arrival at a location) is received.",
+    "strength": "explicit",
+    "check": "verified"
+   },
+   {
+    "element": "E1",
+    "doc": "US20020160766A1",
+    "quote": "generating a tailored request for information using said remote terminal",
+    "why": "A request is received and processed by the location-based application server; the request is for information, not phrased as an event of interest.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E1",
+    "doc": "US20060126601A1",
+    "quote": "receiving, in a central network element, an inquiry from the location-based service concerning an identity of the subscribers in the limited geographic area",
+    "why": "An inquiry is received by a central element, but it concerns subscriber identity in an area rather than an event of interest.",
+    "strength": "partial",
+    "check": "wrong_doc:US20040198397A1"
+   },
+   {
+    "element": "E1",
+    "doc": "US20070149210A1",
+    "quote": "receiving a command from a user's mobile device to locate points of interest near to a location of the user's mobile device",
+    "why": "A command/request is received at the network, but it pertains to points of interest near a location, not to an event of interest.",
+    "strength": "partial",
+    "check": "wrong_doc:US20050255861A1"
+   },
+   {
+    "element": "E1",
+    "doc": "US20040225433A1",
+    "quote": "receiving at least one location of interest at a server",
+    "why": "The server receives a location of interest, which is location input rather than a request pertaining to an event.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E2",
+    "doc": "US20070124472A1",
+    "quote": "receiving application layer signaling from users registering for said presence service, checking said signaling for spatial location information, and storing said spatial location information for use in providing said presence service",
+    "why": "Multiple users register location information (a location source per user), though the text does not use a stream/event data model.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E2",
+    "doc": "US20070270165A1",
+    "quote": "obtaining profile information for users associated with respective mobile user devices associated with a wireless network; obtaining location and presence information for said mobile user devices",
+    "why": "Location and presence are obtained for many mobile user devices, i.e. many users' location information is collected.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E2",
+    "doc": "US20070270166A1",
+    "quote": "location information for a given mobile user device comprising multiple location measurements assigned to particular geographic and temporal bins",
+    "why": "A per-user sequence of location measurements is described, close to a location stream of location events.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E2",
+    "doc": "US20030207683A1",
+    "quote": "monitoring a length of time that each of a plurality of mobile stations has been in an access point coverage area",
+    "why": "A plurality of mobile stations is tracked for location-related presence, but only one attribute (dwell time) is received.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E2",
+    "doc": "US20070149210A1",
+    "quote": "receiving location information for the mobile subscribers of the wireless network from at least one network node of the wireless network",
+    "why": "Location information for many subscribers is received from the network; it is not described as user-generated streams of location events.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E3",
+    "doc": "US20020160766A1",
+    "quote": "generating a structured response to said tailored request for information with said location-based application server, wherein said structured response is dependent on said geographic indicator of said remote terminal",
+    "why": "A result is derived from location and from the request, but not by selecting a location event out of streams.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E3",
+    "doc": "US20070118604A1",
+    "quote": "determining said communications state and said request for notification of said another registered user and deciding said content should be sent to said another registered user or stored",
+    "why": "Presence/communications state is derived in view of the request, though not from among location events in location streams.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E3",
+    "doc": "US20070205888A1",
+    "quote": "the intervention controller is configured to select an event melioration corresponding to the event, and the intervention controller is configured to generate a remote intervention request corresponding to the predefined spatial location and the event melioration",
+    "why": "An event is identified from sensed data at a spatial location and a corresponding action is derived, but not from a plurality of users' location streams.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E3",
+    "doc": "US20060126601A1",
+    "quote": "selecting a context-aware service provider subscribing the SIP event for the obtained context information among the plurality of context-aware service providers",
+    "why": "A service is selected according to the obtained context (a derived event) and the subscription request.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E3",
+    "doc": "US20040225433A1",
+    "quote": "determining at least one spatial object based on the at least one buffer zone",
+    "why": "Spatial events are determined from the location of interest, which is a form of deriving events from location data.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E3",
+    "doc": "US20060270391A1",
+    "quote": "the LBS server 61 determines that the MS 65 cannot receive an incoming call by referring to the database, and blocks the incoming call from the MS 65",
+    "why": "The server derives a state (call rejection) from the mobile's location, but not from a set of location streams.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E4",
+    "doc": "US20070118604A1",
+    "quote": "the SIP server will send the notify message indicating that he has a new message",
+    "why": "A notification event is generated from the derived presence/message state, in effect a derived event output.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E4",
+    "doc": "US20020160766A1",
+    "quote": "the residential finder application 62 is operable to generate a structured residential response that is sent to voice synthesis server 33",
+    "why": "A structured output (response) is generated from the location-based derivation.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E4",
+    "doc": "US20070205888A1",
+    "quote": "the intervention controller is configured to generate a representation of a unique spatial identifier corresponding to the predefined spatial location of the event in the remotely monitored space",
+    "why": "A new output (the remote intervention request) is generated from the perceived event, but not as a stream.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E4",
+    "doc": "US20060126601A1",
+    "quote": "transmitting SIP event notification including the user context information by selecting a context-aware service provider subscribing the SIP event corresponding to the context information",
+    "why": "An event notification (a derived event output) is generated and transmitted based on the context event.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E4",
+    "doc": "US20050143097A1",
+    "quote": "the notification message is a short messaging service (SMS) message, an instant messaging (IM) message, a voice message or an electronic mail message",
+    "why": "A notification message is generated as output in response to the location event, but it is a single message rather than a stream.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E4",
+    "doc": "US20040225433A1",
+    "quote": "The relationship table lists the IDs of all locations of interest provided by clients, such as road segments in a road network database 53, 54, 353, 354 that are affected by an event.",
+    "why": "A relationship table of spatial object IDs and buffer zone IDs is maintained as a derived data structure.",
+    "strength": "partial",
+    "check": "wrong_doc:US6823256B1"
+   },
+   {
+    "element": "E5",
+    "doc": "US6816735B1",
+    "quote": "the server itself might send to the mobile station a tag document or other set of instructions that indicates the number for the mobile station to call",
+    "why": "The server generates an instruction (notification) that makes the mobile station place a call; however, it is not tied to a derived event stream and the mobile is not called a user agent.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E5",
+    "doc": "US20070205888A1",
+    "quote": "RSP 211-214 may alert the MU by transmitting a SIP NOTIFY response message to MSA 205. MSA 205 may then transmit a SIP INVITE message back to RSP 211-214",
+    "why": "A SIP notification leads to a SIP call (INVITE) to an agent, based on a sensed event, but the event is not a derived event stream over plural users' streams.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E5",
+    "doc": "US20070118604A1",
+    "quote": "Finally the CSCF will send a NOTIFY message to the user with the characteristics of the event that it received and was addressed to him.",
+    "why": "A notification about a derived event is sent to the user's user agent, but no call is placed as a result.",
+    "strength": "partial",
+    "check": "verified"
+   },
+   {
+    "element": "E5",
+    "doc": "US20020160766A1",
+    "quote": "options to call the restaurant or receive directions to the restaurant. If the user selects to call the restaurant, the user receives a calling display",
+    "why": "A call is offered/initiated after the structured response, but by user selection and without a user-agent notification.",
+    "strength": "partial",
+    "check": "wrong_doc:US20040192299A1"
+   },
+   {
+    "element": "E5",
+    "doc": "US20060270391A1",
+    "quote": "blocking a call to the MS, when a call connection to the MS is requested, and transmitting a call connection unavailable message to a calling MS",
+    "why": "A call-related notification is generated from the location-based state, but it tells the caller the call is unavailable and does not call a user agent.",
+    "strength": "partial",
+    "check": "verified"
+   }
+  ],
+  "shortlist": [
+   {
+    "doc": "US20070118604A1",
+    "elements_found": [
+     "E1",
+     "E3",
+     "E4",
+     "E5 (partial)"
+    ],
+    "elements_missing": [
+     "E2 (only a general registration description; the cited location-registration passage is in US20070124472A1)",
+     "E5 as a call placed from the derived stream"
+    ],
+    "reason": "Provides a presence/SIP architecture with request-driven derivation and NOTIFY output to a user agent; no call is placed in response to the derived event.",
+    "known_doc": true
+   },
+   {
+    "doc": "US20020160766A1",
+    "elements_found": [
+     "E1",
+     "E3",
+     "E4",
+     "E5 (partial)"
+    ],
+    "elements_missing": [
+     "E2 as plural user location streams",
+     "E5 as notification to call a user agent"
+    ],
+    "reason": "Location-based request/response system with a structured response and a call option, but only a single terminal geographic indicator per request.",
+    "known_doc": true
+   },
+   {
+    "doc": "US6816735B1",
+    "elements_found": [
+     "E3 (partial)",
+     "E4 (partial)",
+     "E5 (partial)"
+    ],
+    "elements_missing": [
+     "E1 as an event-of-interest request",
+     "E2 (single mobile station only)"
+    ],
+    "reason": "Strongest call-placement disclosure (autolocate tag causes dialing) but no location streams and no derived event stream.",
+    "known_doc": true
+   },
+   {
+    "doc": "US20070205888A1",
+    "elements_found": [
+     "E2 (partial)",
+     "E3 (partial)",
+     "E4 (partial)",
+     "E5 (partial)"
+    ],
+    "elements_missing": [
+     "E1 as a request",
+     "E2 as multiple users' streams"
+    ],
+    "reason": "Event-triggered intervention request over SIP, including a NOTIFY-to-INVITE sequence, but it is a single sensing post, not a plurality of user location streams.",
+    "known_doc": true
+   },
+   {
+    "doc": "US20060126601A1",
+    "elements_found": [
+     "E1 (partial)",
+     "E2 (partial)",
+     "E3 (partial)",
+     "E4 (partial)"
+    ],
+    "elements_missing": [
+     "E5"
+    ],
+    "reason": "SIP context event subscription/publication with derived context notification; no call or user-agent call notification.",
+    "known_doc": true
+   },
+   {
+    "doc": "US20060270391A1",
+    "elements_found": [
+     "E2 (partial)",
+     "E3 (partial)",
+     "E5 (partial)"
+    ],
+    "elements_missing": [
+     "E1",
+     "E4"
+    ],
+    "reason": "Call handling based on location area, with an unavailable-call message to the caller; no location streams or derived event stream.",
+    "known_doc": true
+   },
+   {
+    "doc": "US20070149210A1",
+    "elements_found": [
+     "E2 (partial)",
+     "E3 (partial)",
+     "E4 (partial)",
+     "E5 (partial)"
+    ],
+    "elements_missing": [
+     "E1 (only a command)",
+     "E5 as a notification-generated call"
+    ],
+    "reason": "Network-side processing of many subscribers' locations and display to the requesting device, with user-initiated communication; no event-stream derivation and no call notification.",
+    "known_doc": true
+   },
+   {
+    "doc": "US20050143097A1",
+    "elements_found": [
+     "E1",
+     "E2 (partial)",
+     "E3 (partial)",
+     "E4 (partial)"
+    ],
+    "elements_missing": [
+     "E5"
+    ],
+    "reason": "Meeting/arrival notification based on mobile device locations; notification only, no call to a user agent.",
+    "known_doc": true
+   }
+  ],
+  "record_gap": {
+   "summary": "E5 was added at allowance by examiner's amendment: 'generating a notification to call an user agent, based on the generating of the derived event stream' was inserted into claim 1, and claim 5 (originally reciting a notification to call a Session Initiation Protocol user agent) was cancelled.",
+   "record_quote": "On claim 1, line 13, inserted \"generating a notification to call an user agent, based on the generating of the derived event stream.\"",
+   "record_doc": "REC3_examiner_amendment_and_allowance (Examiner's Amendment; see also REC2_applicant_remarks and REC1_non_final_rejection).",
+   "check": "verified"
+  },
+  "combinations": [
+   {
+    "docs": [
+     "US20070118604A1",
+     "US6816735B1"
+    ],
+    "rationale": "US20070118604A1 supplies the plural-user presence/location registrations, the request-driven derivation and a NOTIFY output to a user agent (E1-E4); US6816735B1 supplies the server-generated instruction that causes the mobile station to place a call (E5).",
+    "weakness": "The call in US6816735B1 is made to obtain a location, not as a consequence of a derived event stream, and neither reference calls the mobile a user agent; US6816735B1 has only one user."
+   },
+   {
+    "docs": [
+     "US20070205888A1",
+     "US20070149210A1"
+    ],
+    "rationale": "US20070205888A1 has event perception, a spatial identifier, and a SIP NOTIFY to SIP INVITE sequence toward a remote agent (E3-E5); US20070149210A1 adds network-side processing of many mobile subscribers' location information and delivery to a requesting device (E2-E4).",
+    "weakness": "No document ties the notification-to-call to a derived event stream from plural location streams; US20070205888A1 is a single sensing post and US20070149210A1 only allows user-initiated calling."
+   },
+   {
+    "docs": [
+     "US20020160766A1",
+     "US6816735B1"
+    ],
+    "rationale": "US20020160766A1 provides the location-based request, structured response and downstream call option; US6816735B1 provides a notification instruction that actually dials a number.",
+    "weakness": "Neither has the plurality of location streams or a user-agent call triggered by a derived event stream; the call is optional and user-selected."
+   }
+  ],
+  "not_found": "No document explicitly discloses E5, i.e. a notification generated from a derived event stream that results in calling a user agent (SIP/WAP UA). No document uses a location-stream/location-event model in the claimed sense; the primary references named in the prosecution record (Grannan, Kuhlke, Riedl) and the target specification are not among the provided documents."
+ },
+ "verification": {
+  "quotes": 28,
+  "misattributed": 4,
+  "not_in_corpus": 0,
+  "verified": 24,
+  "distinct_docs_with_verified_quote": 13
+ }
+}
